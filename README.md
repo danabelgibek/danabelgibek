@@ -20,15 +20,24 @@ I work with real-world data end to end: collecting it (APIs, web scraping), clea
 | --- | --- | --- |
 | [Last.fm Track Popularity](https://github.com/danabelgibek/lastfm-track-popularity) | Collected 12,035 tracks via the Last.fm API, built linear regression with an artist-level train/test split | Test R² = 0.71 on unseen artists |
 | [Student Dropout Prediction](https://github.com/danabelgibek/student-dropout-prediction) | Logistic regression on 3,630 students (UCI), odds-ratio analysis, regularization comparison | Recall 0.81, accuracy 89.1% |
-| [Krisha.kz Almaty Real Estate](https://github.com/danabelgibek/krishakz) | Scraped 10,000 flat listings, cleaned the data, EDA by district, size and building year | Price per m² by district, key price drivers |
+| [Almaty Apartment Prices (Krisha.kz)](https://github.com/danabelgibek/krishakz) | Scraped 10,000 apartment listings, analysed prices by district and size, compared linear regression and random forest | Random forest R² = 0.88, typical error 13% |
 | [Volleyball Competition Database](https://github.com/danabelgibek/volleyball-database) | Designed a 12-table PostgreSQL schema in 3NF with an ER diagram and 30 analytical queries | Normalized schema with sample data |
 
 ### Hackathon Products
 
 | Project | Description |
 | --- | --- |
-| [Bagyt](https://github.com/danabelgibek/Bagyt) | Personal university admission route for applicants in Kazakhstan (UNT): explainable rule-based matching across 50 programs at 23 universities. LOCUS Hackathon 2026 |
+| [Bagyt](https://github.com/danabelgibek/Bagyt) | Personal university admission route for applicants in Kazakhstan, based on the Unified National Testing (UNT) score: explainable rule-based matching across 50 programs at 23 universities. LOCUS Hackathon 2026 |
 | [Pathora](https://github.com/danabelgibek/PathoraAI) | Admission route for studying abroad: readiness index, program matching and a dated roadmap. React + TypeScript. LOCUS Hackathon 2026 |
+
+## 🏆 Experience & Achievements
+
+- **LOCUS Startup Hackathon 2026:** built two working products, [Bagyt](https://github.com/danabelgibek/Bagyt) and [Pathora](https://github.com/danabelgibek/PathoraAI); CTO and lead developer of Pathora in a team of five.
+- **Mathematics Tutor (2025):** taught 1-on-1 online mathematics lessons and prepared problem sets for each student's level.
+
+## 📜 Certifications
+
+- *Coming soon.*
 
 ## 📫 Contact
 
